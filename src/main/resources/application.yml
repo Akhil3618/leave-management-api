@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: leave-management-api
+  datasource:
+    url: jdbc:h2:mem:leavedb;DB_CLOSE_DELAY=-1
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    open-in-view: false
+    # run data.sql after Hibernate has created the tables
+    defer-datasource-initialization: true
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
